@@ -7,8 +7,6 @@
 Statically typed · AOT-compiled · Fully self-hosted
 Faster than JavaScript (Node, Deno, Bun) (Node.js ecosystem not supported)
 
-English | [日本語](README.md)
-
 </div>
 
 ## Why ErisScript
@@ -153,7 +151,6 @@ Update an existing installation: `eris update @latest`
 
 Common flags: `--release` / `--debug` / `-O0`–`-O3` / `--target <triple>` / `--link <lib>` / `-L` / `-I`
 
-See [docs/build-and-packages.md](docs/build-and-packages.md) for details.
 
 ---
 
@@ -179,46 +176,6 @@ greeter = { version = "0.1.0", path = "../greeter" }
 eris pkg resolve          # Fetch dependencies into the shared store and generate eris.lock
 eris build                # Build using eris.toml without specifying a file argument
 ```
-
----
-
-## Documentation
-
-| Document | Contents |
-| --- | --- |
-| [BENCH.md](BENCH.md) | Benchmark results, methodology, and technical notes |
-| [std/README.md](std/README.md) | Standard library specification |
-| [docs/build-and-packages.md](docs/build-and-packages.md) | Build modes, linking, cross-compilation, and package management |
-| [examples/](examples/) | wgpu UI / SDL / Wasm / C interop / package demos, etc. |
-
----
-
-## About Benchmarks
-
-Current code generation quality on small microbenchmarks is published in [BENCH.md](BENCH.md).
-
-**Note**: This is not a claim that ErisScript beats Rust / C on every workload.  
-In particular, the `fib` number does not mean "function calls are many times faster"; it is the result of 1-level inlining of pure self-recursion combined with LLVM CSE rewriting the recurrence. See BENCH for details.
-
----
-
-## Editor Support
-
-- **VS Code** (`editors/vscode/`): TextMate syntax highlighting + `eris lsp` client
-- **Zed** (`editors/zed/`): Extension logic written in ErisScript itself and compiled to Wasm
-
----
-
-## Contributors / Special Thanks
-
-<!-- CONTRIBUTORS:START -->
-<p>
-  <a href="https://misskey.systems/@last2014"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/contributors/last2014-en-dark.svg" /><img src="docs/images/contributors/last2014-en-light.svg" width="380" alt="Last2014 (@last2014@misskey.systems) — Added *.wasm to .gitignore &amp; improved license" /></picture></a>
-  <a href="https://github.com/sofia-gros"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/contributors/gh-sofia-gros-en-dark.svg" /><img src="docs/images/contributors/gh-sofia-gros-en-light.svg" width="380" alt="sofia-gros (@sofia-gros) — Creator &amp; Maintainer" /></picture></a>
-</p>
-<!-- CONTRIBUTORS:END -->
-
-<sub>GitHub contributors are synced automatically via GitHub Actions. Non-GitHub contributors (Misskey / Forgejo, etc.) are registered in <a href="contributors.json"><code>contributors.json</code></a> and rendered in the same card format.</sub>
 
 ---
 
