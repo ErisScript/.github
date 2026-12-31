@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/images/erisscript-icon.png" alt="ErisScript" width="112" />
-
 # ErisScript
 
 **Keep the feel of JavaScript, get native performance and predictability.**
