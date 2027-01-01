@@ -1,0 +1,20 @@
+# GitHub automatic release notes configuration.
+# When a release is created with "Generate release notes", pull requests are
+# grouped under these headings by label.
+changelog:
+  exclude:
+    labels:
+      - ignore-for-release
+  categories:
+    - title: Features
+      labels:
+        - enhancement
+    - title: Bug Fixes
+      labels:
+        - bug
+    - title: Documentation
+      labels:
+        - documentation
+    - title: Other Changes
+      labels:
+        - "*"

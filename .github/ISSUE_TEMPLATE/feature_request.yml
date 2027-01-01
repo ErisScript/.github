@@ -1,0 +1,37 @@
+name: Feature request
+description: Propose a new feature or an improvement
+title: "[feat]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the proposal. For language-changing proposals, an RFC may be requested — see the `rfcs/` folder in the ErisScript/.github repository.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / motivation
+      description: What problem does this solve? Who benefits, and how?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should be added or changed? Include example code where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches you considered, and why this proposal is preferable
+    validations:
+      required: false
+  - type: textarea
+    id: completion
+    attributes:
+      label: Completion conditions
+      description: How will we know this is done? (Tests, observable behavior, documentation)
+    validations:
+      required: false
